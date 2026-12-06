@@ -2,7 +2,7 @@ from PIL import Image
 import numpy as np
 
 # Load image
-img = Image.open(r'D:\Games\gta 5\32-bit-pixel-art-effect-style-sample-1354738534.jpeg').convert('L')  # 'L' for grayscale
+img = Image.open('input.jpeg').convert('L')  # 'L' for grayscale
 img = img.resize((32, 32))  # Resize to 32x32 if needed
 
 # Convert to numpy array
